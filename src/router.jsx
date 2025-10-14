@@ -39,7 +39,7 @@ import BankTransfer from "./pages/adminRole/PaymentTransfer/features/BankTransfe
 import FlaggedUsers from "./pages/adminRole/ReportsValidation/features/FlaggedUsers/features";
 
 // User Role imports
-import RoomScanner from "./pages/userRole/dashboard/details/RoomScanner ";
+import RoomScanner from "./pages/userRole/dashboard/details/RoomScanner";
 import AnalyzingFile from "./pages/userRole/dashboard/details/AnalyzingFile";
 import ImagedDetails from "./pages/userRole/dashboard/details/ImagesDetail";
 import PostNewJob from "./pages/userRole/postNewJob";
