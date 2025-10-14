@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import ChatScreen from "./features/chatScreen";
+import ChatScreen from "./features/ChatScreen";
 
 const UserMessages = () => {
   return (
