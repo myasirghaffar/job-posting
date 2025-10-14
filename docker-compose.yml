@@ -1,0 +1,22 @@
+version: '3.8'
+
+services:
+  react-app-dev:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "5192:5192"
+    environment:
+      - NODE_ENV=production   # ya development, jo chahiye wo rakho
+    volumes:
+      - .:/app
+    labels:
+      - subdomain=jb.workbrink.com
+      - websiteName=jobposting-app
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:5192"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+
